@@ -37,49 +37,49 @@ to be read as
 `25 12`
 
 ***
-### [`Walls`](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
+### [`Walls`](Walls-and-Floors) `x y label width height` [repeatable]
 Working examples:
 
 `Walls` `15 3 Kitchen 9 3`
 
 `Walls` `15 3 Kitchen 9 3 1 3 Living 4 3 10 1 Kitchen 5 3`
 
-### [`Floors`](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
+### [`Floors`](Walls-and-Floors) `x y label width height` [repeatable]
 Working examples:
 
 `Floors` `1 6 Dining 9 27`
 
 `Floors` `1 6 Dining 9 27 11 1 Hall 4 3 11 6 Dining 5 3`
 
-### [`Entry`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
+### [`Entry`](Relocations) `x y`
 Working example:
 
 `Entry` `1 6`
 
-### [`Kitchen`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
+### [`Kitchen`](Relocations) `x y`
 Working example:
 
 `Kitchen` `14 8`
 
-### [`Bed`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
+### [`Bed`](Relocations) `x y`
 Working example:
 
 `Bed` `8 3`
 
-### [`Cellar`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
+### [`Cellar`](Relocations) `x y`
 Working example:
 
 `Cellar` `6 10`
 
-### [`Level3`](https://github.com/mjSurber/FarmHouseRedone/wiki/Level-3-Upgrades) `x y [-destructive] [name]` [repeatable]
+### [`Level3`](Level-3-Upgrades) `x y [-destructive] [name]` [repeatable]
 Working examples:
 
 `Level3` `9 15`
 
 `Level3` `9 15 12 26 attic 3 10 lounge -destructive`
 
-### [`Spouse`](https://github.com/mjSurber/FarmHouseRedone/wiki/Spouse) `x y [-flag(s)] [!name blacklist] [+name whitelist] [=name override]` [repeatable]
-This property is much more complex than most others, with several optional fields.  Please visit the [Spouse](https://github.com/mjSurber/FarmHouseRedone/wiki/Spouse) page for a more detailed explanation of the feature.
+### [`Spouse`](Spouse) `x y [-flag(s)] [!name blacklist] [+name whitelist] [=name override]` [repeatable]
+This property is much more complex than most others, with several optional fields.  Please visit the [Spouse](Spouse) page for a more detailed explanation of the feature.
 
 Working examples:
 

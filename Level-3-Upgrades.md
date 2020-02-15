@@ -4,7 +4,7 @@ Level 3 upgrades expand on the house upgrade that provides you with a Cellar.  D
 ### `Level3` `x y [-destructive] [name]` [repeatable]
 
 ## Overview
-Much like [spouse rooms](https://github.com/mjSurber/FarmHouseRedone/wiki/Spouse), Level 3 upgrades are smaller maps which are pasted into the FarmHouse map.  The coordinates for each level 3 upgrade will be the **top left tile** for the region being pasted into.  When using the default cellar stairs, use this image guide below.  The tile coordinate is marked in green, and the region highlighted in yellow.
+Much like [spouse rooms](Spouse), Level 3 upgrades are smaller maps which are pasted into the FarmHouse map.  The coordinates for each level 3 upgrade will be the **top left tile** for the region being pasted into.  When using the default cellar stairs, use this image guide below.  The tile coordinate is marked in green, and the region highlighted in yellow.
 
 ![](https://i.gyazo.com/bdefae1aa09a3ebfe35e2d2452cd38fa.png)
 

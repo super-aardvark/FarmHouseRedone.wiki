@@ -20,4 +20,4 @@ The Kitchen property does not do very much, but tells your Spouse where to stand
 The Bed property allows you to move the bed while allowing the spouse to continue to path to it to sleep at night.  This tile should be the center of the double bed, or the right side of the single bed.
 
 ### Cellar
-Not to be confused with [relocating the cellar stairs](https://github.com/mjSurber/FarmHouseRedone/wiki/Level-3-Upgrades), the Cellar property allows you to specify the tile on which you should appear when you have left the cellar and entered the FarmHouse.
+Not to be confused with [relocating the cellar stairs](Level-3-Upgrades), the Cellar property allows you to specify the tile on which you should appear when you have left the cellar and entered the FarmHouse.

@@ -34,7 +34,7 @@ Having done that, just by giving them the same label, these walls are now part o
 
 `Walls` `13 5 Hall 4 3 11 6 Hall 2 3 17 6 Hall 2 3`
 
-If this is too difficult to read, or you're having issues with things being out of order, you can use a "space equivalent" to help separate them.  To find a list of space equivalents, please visit the [Map Properties](https://github.com/mjSurber/FarmHouseRedone/wiki/Map-Properties) page.
+If this is too difficult to read, or you're having issues with things being out of order, you can use a "space equivalent" to help separate them.  To find a list of space equivalents, please visit the [Map Properties](Map-Properties) page.
 
 `Walls` `(13 5 Hall 4 3, 11 6 Hall 2 3, 17 6 Hall 2 3)`
 
