@@ -24,4 +24,4 @@ This property defines one or more frames of animation which the spouse will perf
 
 ## Patio Location
 
-The patio's location on the farm can also be customized.  See [[Farm Relocations]].
+The patio's location on the farm can also be customized.  See [[Exterior Relocations]].
